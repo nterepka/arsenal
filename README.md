@@ -1,0 +1,1 @@
+This is a vibecoded World War II logistics simulator for 9th grade students. It is intended to teach students about the movement of materiel and troops from production to deployment from 1933 to 1945. It includes unskippable writing reflections at the end of each level. 
