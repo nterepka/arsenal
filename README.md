@@ -4,7 +4,7 @@ Level 0: Manage the United States' industrial economy during the Depression, the
 
 Level 1: Ship materiel across the Atlantic to help liberate France. Avoid U-boats and manage fuel supplies.
 
-Level 2: Rebuild French rail networks to deliver materiel from the ports further inland. Avoid German bombs
+Level 2: Rebuild French rail networks to deliver materiel from the ports further inland. Avoid German bombs.
 
 Level 3: Transport goods by truck from depots to the frontlines. Avoid German saboteurs.
 
